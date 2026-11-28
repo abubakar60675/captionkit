@@ -1,0 +1,41 @@
+---
+name: Bug Report
+about: Report a bug in CaptionKit
+title: "[Bug] "
+labels: bug
+assignees: ""
+---
+
+## Describe the bug
+
+A clear and concise description of what went wrong.
+
+## To reproduce
+
+Steps to reproduce the behavior:
+
+1. Run `captionkit ...`
+2. With file type / language ...
+3. See error
+
+## Expected behavior
+
+What you expected to happen.
+
+## Environment
+
+- OS: [e.g. Ubuntu 22.04, macOS 14, Windows 11]
+- Python version: [e.g. 3.12]
+- CaptionKit version: [e.g. 0.1.0]
+- Device: [CPU / CUDA / Apple Silicon]
+- ffmpeg version (if relevant): [e.g. 6.1]
+
+## Logs / error output
+
+```
+Paste any error output here
+```
+
+## Additional context
+
+Add any other context (sample file, screenshots, etc.).
