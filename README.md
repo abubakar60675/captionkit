@@ -27,7 +27,7 @@ CaptionKit runs entirely on your machine. Your media never leaves your computer.
 
 ## Install
 
-Requires Python 3.9+ and ffmpeg.
+Requires Python 3.10+ and ffmpeg.
 
 ```bash
 # Install ffmpeg (if not already installed)
