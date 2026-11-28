@@ -4,8 +4,13 @@
 
 CaptionKit runs entirely on your machine. Your media never leaves your computer. It uses [faster-whisper](https://github.com/SYSTRAN/faster-whisper) for transcription and ffmpeg for burning captions into video — both free and open source.
 
-<!-- Screenshot placeholder: replace with an actual terminal screenshot -->
-<!-- ![CaptionKit demo](docs/screenshot.png) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abubakar60675/captionkit/main/assets/demo-terminal.gif" alt="CaptionKit terminal demo" width="700">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abubakar60675/captionkit/main/assets/demo-burn.gif" alt="CaptionKit karaoke burn demo" width="280">
+</p>
 
 ## Why CaptionKit?
 
@@ -30,8 +35,11 @@ Requires Python 3.9+ and ffmpeg.
 # Ubuntu:  sudo apt install ffmpeg
 # Windows: https://ffmpeg.org/download.html
 
-# Install CaptionKit
+# Install from PyPI
 pip install captionkit
+
+# Or with pipx (isolated install)
+pipx install captionkit
 ```
 
 For GPU acceleration (optional):
@@ -156,7 +164,7 @@ brew install font-noto-sans font-noto-sans-cjk
 ## Development
 
 ```bash
-git clone https://github.com/mabubakr/captionkit.git
+git clone https://github.com/abubakar60675/captionkit.git
 cd captionkit
 python -m venv .venv
 source .venv/bin/activate
@@ -170,6 +178,10 @@ ruff check src/ tests/
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution guide.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## Roadmap
 

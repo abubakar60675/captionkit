@@ -17,4 +17,5 @@ venv/
 *.ass
 *.json
 !pyproject.toml
+!assets/*.gif
 .DS_Store
